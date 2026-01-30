@@ -1,0 +1,59 @@
+{
+	"name": "tina-telephony",
+	"version": "0.1.1",
+	"description": "Get SIM information and send SMS messages per SIM",
+	"main": "build/index.js",
+	"types": "build/index.d.ts",
+	"source": "src/index.ts",
+	"scripts": {
+		"build": "tsc -p tsconfig.json",
+		"build:plugin": "tsc -p plugin/tsconfig.json",
+		"clean": "expo-module clean",
+		"lint": "expo-module lint",
+		"test": "expo-module test",
+		"prepare": "expo-module prepare",
+		"prepublishOnlyOld": "expo-module prepublishOnly",
+		"prepublishOnly": "yarn build && yarn build:plugin",
+		"expo-module": "expo-module",
+		"open:ios": "xed example/ios",
+		"open:android": "open -a \"Android Studio\" example/android"
+	},
+	"files": [
+		"build",
+		"plugin/build",
+		"android",
+		"ios",
+		"src",
+		"app.plugin.js",
+		"package.json",
+		"README.md"
+	],
+	"keywords": [
+		"react-native",
+		"expo",
+		"tina-telephony",
+		"TinaTelephony",
+		"sendsms",
+		"getsiminfo"
+	],
+	"repository": "https://github.com/thuyqt/tina-telephony",
+	"bugs": {
+		"url": "https://github.com/thuyqt/tina-telephony/issues"
+	},
+	"author": "Thuy Tran <thuy.tranquan@gmail.com> (https://github.com/thuyqt)",
+	"license": "MIT",
+	"homepage": "https://github.com/thuyqt/tina-telephony#readme",
+	"jest": {
+		"preset": "expo-module-scripts"
+	},
+	"devDependencies": {
+		"@types/react": "~19.0.10",
+		"expo-module-scripts": "^4.1.10"
+	},
+	"peerDependencies": {
+		"expo": "*"
+	},
+	"expo": {
+		"plugins": ["./plugin/build/withTinaTelephony.js"]
+	}
+}

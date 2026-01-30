@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["TinaTelephonyModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.tina.telephony.TinaTelephonyModule"]
+  }
+}

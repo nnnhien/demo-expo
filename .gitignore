@@ -1,0 +1,67 @@
+# =============================
+# Node / Yarn (global)
+# =============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+yarn.lock
+package-lock.json
+
+# =============================
+# Expo / Metro
+# =============================
+.expo/
+.expo-shared/
+dist/
+tmp/
+.DS_Store
+
+# =============================
+# Build outputs (JS/TS)
+# =============================
+build/
+**/build/
+
+# =============================
+# OS / Editor junk
+# =============================
+Thumbs.db
+*.swp
+*.swo
+*.log
+.idea/
+.vscode/
+*.iml
+
+# =============================
+# Mobile build artifacts
+# (Android / iOS outputs only, not source)
+# =============================
+**/android/build/
+**/android/app/build/
+**/.gradle/
+**/local.properties
+
+**/ios/build/
+**/ios/Pods/
+**/ios/DerivedData/
+
+# =============================
+# Archives / Packages
+# =============================
+*.tar.gz
+*.tgz
+*.apk
+*.aab
+*.ipa
+
+# Keep packed modules for EAS build
+!packages/*/*.tgz
+
+# =============================
+# Environment / Secrets
+# =============================
+.env
+.env.*
+!.env.example

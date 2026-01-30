@@ -1,0 +1,125 @@
+{
+  "expo": {
+    "name": "AIBizSell",
+    "slug": "incomsoft-aibizsell",
+    "description": "AIBizSell tự động âm thầm, cần mẫn, tận tụy kết nối khách hàng và mang cơ hội kiếm tiền về cho bạn. Dù bạn đang bận rộn - di chuyển, họp, làm việc hay trò chuyện, ...",
+    "owner": "thuyqt",
+    "version": "0.0.1",
+    "runtimeVersion": "0.0.1",
+		"jsEngine": "hermes",	// must change [runtimeVersion] every public build
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "scheme": "aibs",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#ffffff",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "requireFullScreen": true,
+      "bundleIdentifier": "com.incomsoft.aibizsell",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app accesses your camera to Take Photos and Scan QR codes",
+        "NSMicrophoneUsageDescription": "This app accesses your microphone for Voice Typing",
+        "NSContactsUsageDescription": "The app accesses your contacts to get the Contacts list",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        }
+      },
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "appStoreUrl": "https://apps.apple.com/vn/app/id1543886508"
+    },
+    "android": {
+      "package": "com.incomsoft.aibizsell",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "ACCESS_NETWORK_STATE",
+        "INTERNET",
+				"CAMERA",
+        "NOTIFICATIONS",
+				"READ_CONTACTS",
+				"READ_PHONE_STATE",
+				"READ_PHONE_NUMBERS",
+				"SEND_SMS"
+      ],
+      "googleServicesFile": "./google-services.json",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.incomsoft.aibizsell"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow the app to access your camera to Take Photos and Scan QR Codes",
+          "microphonePermission": "Allow the app to access your microphone for Voice Typing",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "Allow the app to access your contacts to get the Contacts list"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notify.png",
+          "color": "#000000",
+          "defaultChannel": "default",
+          "enableBackgroundRemoteNotifications": true
+        }
+      ],
+      [
+        "expo-sqlite",
+        {
+          "enableFTS": true,
+          "useSQLCipher": true,
+          "android": {
+            "enableFTS": false,
+            "useSQLCipher": false
+          },
+          "ios": {
+            "customBuildFlags": [
+              "-DSQLITE_ENABLE_DBSTAT_VTAB=1 -DSQLITE_ENABLE_SNAPSHOT=1"
+            ]
+          }
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+      "expo-secure-store",
+      "expo-web-browser"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "2b1f9df5-c5a6-4a36-a762-24104e55816b"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/2b1f9df5-c5a6-4a36-a762-24104e55816b"
+    }
+  }
+}

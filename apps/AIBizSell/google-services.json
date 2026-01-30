@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "55472598268",
+    "project_id": "aibizsell-incomsoft",
+    "storage_bucket": "aibizsell-incomsoft.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:55472598268:android:17c8445043aae6c281fb79",
+        "android_client_info": {
+          "package_name": "com.incomsoft.aibizsell"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsPMzS1shrwLKHt4vMGVAIhZuIzDvxTl8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

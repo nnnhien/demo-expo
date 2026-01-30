@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Tina Debug",
+    "slug": "tina-debug",
+    "description": "debug app ...",
+    "owner": "thuyqt",
+    "version": "0.0.1",
+    "runtimeVersion": "0.0.1",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "scheme": "tina",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "bundleIdentifier": "com.incomsoft.tina.debug",
+      "buildNumber": "1",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.incomsoft.tina.debug",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+				"android.permission.READ_PHONE_STATE",
+				"android.permission.READ_PHONE_NUMBERS",
+				"android.permission.SEND_SMS"
+      ]
+    }
+  }
+}

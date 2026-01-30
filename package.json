@@ -1,0 +1,18 @@
+{
+  "name": "monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "android": "expo run:android",
+    "ios": "expo run:ios"
+  },
+  "dependencies": {
+    "expo": "~53.0.24",
+    "react": "19.0.0",
+    "react-native": "0.79.6"
+  }
+}
